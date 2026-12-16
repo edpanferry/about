@@ -1,10 +1,5 @@
-# My email signature
+# About
 
-Email signature for Ferry Edpan – full-stack web developer (www.edpanferry.com).
+Ferry Edpan – full-stack web developer from the Philippines, building with WordPress, Laravel and React since 2021.
 
-**Live:** https://edpanferry.github.io/email-sign/
-
-- `index.html` – the signature. Open the live page, press Ctrl+A, Ctrl+C, and paste it into your email app's signature settings.
-- `assets/` – the images the signature loads from GitHub Pages.
-
-All styles are inline and the layout uses tables, so it works in Gmail, Outlook and Apple Mail.
+**Website:** https://www.edpanferry.com
