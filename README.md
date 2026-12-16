@@ -2,7 +2,7 @@
 
 Email signature for Ferry Edpan – full-stack web developer (www.edpanferry.com).
 
-**Live:** https://edpanferry.github.io/my-email-signature/
+**Live:** https://edpanferry.github.io/email-sign/
 
 - `index.html` – the signature. Open the live page, press Ctrl+A, Ctrl+C, and paste it into your email app's signature settings.
 - `assets/` – the images the signature loads from GitHub Pages.
