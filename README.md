@@ -6,6 +6,6 @@ Email signature for Ferry Edpan – full-stack web developer (www.edpanferry.com
 - `sig-ref.html` – the same signature as a bare `<table>` (HTML only).
 - `index.html` – preview page with every design version and copy buttons.
 - `sig-*.html` – earlier design versions.
-- `icons/` – source PNGs. The signatures load the hosted copies from `https://edpanferry.com/wp-content/uploads/2026/12/`.
+- 
 
 All styles are inline and the layout uses tables, so it works in Gmail, Outlook and Apple Mail.
